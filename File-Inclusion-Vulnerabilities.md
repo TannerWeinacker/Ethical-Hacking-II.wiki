@@ -37,4 +37,8 @@ And it will come out looking like this
 
 ![image](https://user-images.githubusercontent.com/70591825/190028529-0fdd4743-1ad3-4074-a0bc-7a6d10f19957.png)
 
+### PHP syntax help
+https://www.php.net/manual/en/function.shell-exec.php
+
+
 
