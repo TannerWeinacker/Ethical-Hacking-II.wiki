@@ -10,6 +10,7 @@ In this step, we will need to find the byte count that it takes to break the vul
 We are running a script called "fuzzer", and fuzzer will overload the buffer of bert with "A"'s to give us the number of bytes that it takes to break bert.
 (Image)
 ### Finding the offset
+
 ### Overwriting EIP
 ### Finding bad characters
 ### Creating a breakpoint
